@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Restaurant Order System</title>
+  <style>
+    body{
+      font-family: Arial;
+      padding:60px;
+    }
+
+    .menu-item{
+      border:60px solid #ccc;
+      padding:60px;
+      margin:60px;
+      width:200px;
+    }
+
+    button{
+      background:green;
+      color:white;
+      border:none;
+      padding:8px;
+      cursor:pointer;
+    }
+
+    #cart{
+      margin-top:60px;
+      border-top:2px solid black;
+      padding-top:20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Restaurant Menu</h1>
+<p style="color: red; font-size: 20px;">FAST FOOD</p>
+<div class="menu-item">
+  <img src="c:\Users\User\Pictures\Screenshots\Screenshot 2026-05-29 142626.png">
+
+  <h3>Burger</h3>
+  <p>2k</p>
+  <button onclick="addToCart('Burger',35)">
+    Add to Cart
+  </button>
+</div>
+<div class="menu-item">
+  <img src="c:\Users\User\Pictures\Screenshots\Screenshot 2026-05-29 142803.png">
+  <h3>Pizza</h3>
+  <p>3k</p>
+  <button onclick="addToCart('Pizza',28)">
+    Add to Cart
+  </button>
+</div>
+<h3>Pilau</h3>
+  <p>10k</p>
+  <button onclick="addToCart('Pilau',12)">
+    Add to Cart
+  </button>
+</div>
+<p style="color: red; font-size: 20px;">Continental Meals</p>
+
+<div class="menu-item">
+  <img src="c:\Users\User\Pictures\Screenshots\Screenshot 2026-05-29 143043.png">
+  <h3>Brochette</h3>
+  <p>1k</p>
+  <button onclick="addToCart('Brochette',108)">
+    Add to Cart
+  </button>
+  <div class="menu-item">
+  <h3>Fried chicken</h3>
+  <p>5k</p>
+  <button onclick="addToCart('Fried chicken',92)">
+    Add to Cart
+  </button>
+  </div>
+  <p style="color: red; font-size: 20px;">Drinks</p>
+<div class="menu-item">
+  <h3>Juice</h3>
+  <p>1k-3k</p>
+  <button onclick="addToCart('Juice',212)">
+    Add to Cart
+  </button>
+</div>
+<div class="menu-item">
+  <h3>Coffee</h3>
+  <p>2k-5k</p>
+  <button onclick="addToCart('Coffee',92)">
+    Add to Cart
+  </button>
+</div>
+<div class="menu-item">
+  <h3>Fruit salade</h3>
+  <p>2k</p>
+  <button onclick="addToCart('Fruit salade',92)">
+    Add to Cart
+  </button>
+</div>
+<div id="cart">
+  <h2>Cart</h2>
+
+  <ul id="cart-items"></ul>
+
+  <h3 id="total">Total: 0k</h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
